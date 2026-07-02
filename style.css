@@ -1,0 +1,698 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+}
+
+/* NAVBAR */
+
+nav{
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:25px 80px;
+
+    background:rgba(0,0,0,0.25);
+    backdrop-filter:blur(8px);
+
+    z-index:100;
+}
+
+.logo{
+    color:white;
+    font-size:42px;
+    letter-spacing:1px;
+    font-family:'Cormorant Garamond',serif;
+    font-weight:700;
+    transition:0.3s;
+}
+
+.logo:hover{
+    color:#D4AF37;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:35px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#D4AF37;
+    border-bottom:2px solid #D4AF37;
+    padding-bottom:5px;
+}
+
+/* HERO SECTION */
+
+.hero{
+    height:90vh;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.65),
+        rgba(0,0,0,0.65)
+    ),
+    url("images/hero.jpg");
+
+    background-size:cover;
+    background-position:top center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+}
+
+.hero-content{
+    color:white;
+}
+
+.hero-content h1{
+    font-size:68px;
+    font-family:'Cormorant Garamond',serif;
+}
+
+.hero-content p{
+    font-size:24px;
+    margin-top:20px;
+}
+
+.tagline{
+    letter-spacing:5px;
+    font-size:14px;
+    margin-bottom:20px;
+    color:#D4AF37;
+}
+
+button{
+    margin-top:30px;
+
+    padding:15px 40px;
+
+    background:#D4AF37;
+    color:white;
+
+    border:none;
+    border-radius:30px;
+
+    font-size:18px;
+    font-weight:500;
+
+    cursor:pointer;
+
+    transition:0.4s;
+}
+
+button:hover{
+    background:white;
+    color:black;
+    transform:translateY(-3px);
+}
+
+/* COLLECTIONS */
+
+.collections{
+    padding:100px 80px;
+    background:#faf8f3;
+}
+
+.collections h2{
+    text-align:center;
+    font-size:50px;
+    margin-bottom:50px;
+    font-family:'Cormorant Garamond', serif;
+}
+
+.collection-container{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:500px;
+    object-fit:cover;
+    object-position:top;
+}
+
+.card h3{
+    text-align:center;
+    padding:20px;
+    font-size:28px;
+    font-family:'Cormorant Garamond', serif;
+}
+
+/* ABOUT SECTION */
+
+.about{
+    padding:100px 100px;
+    background:white;
+}
+
+.about-content{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+}
+
+.about-tag{
+    color:#D4AF37;
+    letter-spacing:4px;
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+.about h2{
+    font-size:52px;
+    font-family:'Cormorant Garamond',serif;
+    margin-bottom:25px;
+}
+
+.about-description{
+    font-size:18px;
+    line-height:1.8;
+    color:#666;
+    margin-bottom:35px;
+}
+
+.about-btn{
+    background:#D4AF37;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+/* WHY US */
+
+.why-us{
+    padding:100px 80px;
+    background:#faf8f3;
+    text-align:center;
+}
+
+.why-tag{
+    color:#D4AF37;
+    letter-spacing:4px;
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+.why-us h2{
+    font-size:52px;
+    font-family:'Cormorant Garamond',serif;
+    margin-bottom:60px;
+}
+
+.why-container{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.why-card{
+    background:white;
+    padding:45px 30px;
+    border-radius:15px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+
+    transition:0.4s;
+
+    border-top:4px solid transparent;
+}
+
+.why-card:hover{
+    transform:translateY(-10px);
+
+    border-top:4px solid #D4AF37;
+
+    box-shadow:0 15px 40px rgba(0,0,0,0.12);
+}
+
+.why-card h3{
+    margin-bottom:15px;
+    font-size:24px;
+    font-family:'Cormorant Garamond',serif;
+}
+
+.why-card p{
+    color:#666;
+    line-height:1.7;
+}
+
+/* GALLERY PREVIEW */
+
+.gallery-preview{
+    padding:100px 80px;
+    background:white;
+    text-align:center;
+}
+
+.gallery-tag{
+    color:#D4AF37;
+    letter-spacing:4px;
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+.gallery-preview h2{
+    font-size:52px;
+    margin-bottom:60px;
+    font-family:'Cormorant Garamond',serif;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:450px;
+
+    object-fit:cover;
+    object-position:top;
+
+    border-radius:15px;
+}
+
+.gallery-grid img:hover{
+    transform:scale(1.03);
+}
+
+/* CONTACT */
+
+.contact-section{
+    padding:100px 80px;
+    background:#faf8f3;
+    text-align:center;
+}
+
+.contact-tag{
+    color:#D4AF37;
+    letter-spacing:4px;
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+.contact-section h2{
+    font-size:52px;
+    margin-bottom:60px;
+    font-family:'Cormorant Garamond',serif;
+}
+
+.contact-container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.contact-card{
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.contact-card h3{
+    margin-bottom:15px;
+    font-family:'Cormorant Garamond',serif;
+    font-size:28px;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:90px 20px;
+}
+
+footer h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+footer p{
+    color:#bbb;
+}
+
+.copyright{
+    margin-top:20px;
+    font-size:14px;
+}
+
+.socials{
+    margin-top:25px;
+}
+
+.socials a{
+    color:#D4AF37;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:18px;
+}
+
+.socials a:hover{
+    color:white;
+}
+
+.contact-card{
+    transition:0.4s;
+}
+
+.contact-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,0,0,0.12);
+}
+
+
+/* ABOUT PAGE */
+
+.about-page{
+    padding:220px 100px 120px;
+    text-align:center;
+    background:#faf8f3;
+}
+
+.about-page h1{
+    font-size:65px;
+    margin-bottom:25px;
+    font-family:'Cormorant Garamond',serif;
+}
+
+.about-page p{
+    max-width:900px;
+    margin:auto;
+    font-size:20px;
+    line-height:1.8;
+    color:#555;
+}
+
+.about-details{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+
+    gap:40px;
+
+    padding:0 100px 120px;
+}
+
+.about-box{
+    background:white;
+    padding:50px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    transition:0.4s;
+}
+
+.about-box:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 40px rgba(0,0,0,0.12);
+    border-top:4px solid #D4AF37;
+}
+
+.about-box h2{
+    margin-bottom:20px;
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:40px;
+}
+
+.about-box p{
+    color:#666;
+
+    line-height:1.8;
+}
+
+.difference{
+    padding:100px 120px;
+    text-align:center;
+    background:#faf8f3;
+}
+
+.difference h2{
+    font-size:52px;
+    font-family:'Cormorant Garamond',serif;
+    margin:20px 0;
+}
+
+.difference p{
+    max-width:900px;
+    margin:auto;
+    line-height:1.8;
+    color:#666;
+    font-size:18px;
+}
+
+/* GALLERY PAGE */
+
+.gallery-page{
+    padding:220px 80px 120px;
+    text-align:center;
+    background:#faf8f3;
+}
+
+.gallery-page h1{
+    font-size:65px;
+    margin-bottom:60px;
+    font-family:'Cormorant Garamond',serif;
+}
+
+.gallery-item{
+    text-align:center;
+}
+
+.gallery-item h3{
+    margin-top:15px;
+    font-size:28px;
+    font-family:'Cormorant Garamond', serif;
+}
+
+.gallery-item{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.active{
+    color:#D4AF37 !important;
+}
+
+/* CONTACT PAGE */
+
+.contact-page{
+    padding:220px 80px 120px;
+    text-align:center;
+    background:#faf8f3;
+}
+
+.contact-page h1{
+    font-size:65px;
+    margin-bottom:20px;
+    font-family:'Cormorant Garamond', serif;
+}
+
+.contact-intro{
+    max-width:700px;
+    margin:0 auto 60px;
+    color:#666;
+    line-height:1.8;
+}
+
+.contact-form{
+    max-width:700px;
+    margin:60px auto 0;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:18px;
+    margin-bottom:20px;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.contact-form textarea{
+    height:180px;
+    resize:none;
+}
+
+.contact-form button{
+    background:#D4AF37;
+    color:white;
+
+    border:none;
+
+    padding:15px 40px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:0.3s;
+}
+
+.contact-form button:hover{
+    background:#b89328;
+}
+
+/* LOGIN PAGE */
+
+.login-page{
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    background:#faf8f3;
+}
+
+.login-box{
+    width:450px;
+
+    background:white;
+
+    padding:50px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+
+    text-align:center;
+}
+
+.login-tag{
+    color:#D4AF37;
+
+    letter-spacing:4px;
+
+    font-size:14px;
+
+    margin-bottom:15px;
+}
+
+.login-box h1{
+    font-size:55px;
+
+    margin-bottom:40px;
+
+    font-family:'Cormorant Garamond', serif;
+}
+
+.login-box input{
+    width:100%;
+
+    padding:18px;
+
+    margin-bottom:20px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#f5f5f5;
+
+    font-size:16px;
+}
+
+.login-box button{
+    width:100%;
+
+    background:#D4AF37;
+
+    color:white;
+
+    border:none;
+
+    padding:18px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:0.3s;
+}
+
+.login-box button:hover{
+    background:#C49B2C;
+    transform:translateY(-2px);
+}
+
+.login-box button{
+    transition:0.3s;
+}
+
+.register-text{
+    margin-top:25px;
+    color:#666;
+}
+
+.login-box a{
+    color:#D4AF37;
+    text-decoration:none;
+    font-weight:600;
+}
+
+nav ul li a{
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#D4AF37;
+}
